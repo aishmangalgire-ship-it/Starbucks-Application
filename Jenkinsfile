@@ -29,8 +29,8 @@ pipeline {
             steps {
                 script {
                     withDockerRegistry(credentialsId: 'docker') {
-                        sh "docker tag starbucks aishmangalgire-ship-i/starbucks:latest"
-                        sh "docker push aishmangalgire-ship-i/starbucks:latest"
+                        sh "docker tag starbucks pushpamangalgire/starbucks:latest"
+                        sh "docker push pushpamangalgire/starbucks:latest"
                     }
                 }
             }
